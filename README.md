@@ -17,7 +17,7 @@ To determine the acceleration of four bar linkages given, input is crank(ω2) an
 <img width="982" height="402" alt="Screenshot 2026-12-01 220927" src="https://github.com/user-attachments/assets/d829ef72-79c4-40c6-8031-509dc0dc49ee" />
 
 
-### Name:
+### Name: Sanjana K
 ### Register Number: 26017307
 
 ## RESULT:
